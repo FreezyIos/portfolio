@@ -61,8 +61,10 @@
 ## 📸 Галерея Интерфейсов
 
 
-![UI Details](./images/ui-details1.jpg)
-![UI Details](./images/ui-details2.jpg)
+![UI Modal](./images/ui-details1.jpg)
+![UI Dialog with Raven](./images/ui-details2.jpg)
+![ErrorPage 403](./images/error403.jpg)
+![ErrorPage 404](./images/error404.jpg)
 
 ---
 
