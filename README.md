@@ -63,8 +63,8 @@
 ## 📬 Контакты
 Я открыт для предложений по сотрудничеству в любых указанных направлениях.
 
-- **Telegram:** @matvey_freezy
-- **TG Channel:** @freezy_dev
+- **Telegram:** [@matvey_freezy](https://t.me/matvey_freezy)
+- **TG Channel:** [@freezy_dev](https://t.me/freezy_dev) 
 - **Email:** m.levochkin@freezyforce.ru
 
 ---
