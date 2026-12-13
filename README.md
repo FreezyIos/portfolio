@@ -19,9 +19,11 @@ A privacy-focused browser with a customizable interface and an independent rende
 ### Freezy Force
 **Studio website · In development**
 
-The website for Freezy Force, with a home for the studio’s work and updates.
+A multilingual website for an independent game studio, with a showcase for Yomi: The Boundary and a CMS for projects, news, and careers.
 
-[Freezy Force website →](https://freezyforce.ru/)
+<a href="./freezy-force"><img src="./freezy-force/images/studio-home.jpg" alt="Freezy Force studio website homepage" width="640"></a>
+
+[View the case study →](./freezy-force) · [Studio website](https://freezyforce.ru/)
 
 ### The Last Wave
 **Game promo website · UI/UX and full-stack development**
