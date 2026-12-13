@@ -1,71 +1,44 @@
-# 👨‍💻 Portfolio | Creative Development & Design
-
-Привет! Я — разработчик и дизайнер, работающий на стыке технологий и искусства. Этот репозиторий представляет собой коллекцию моих лучших работ в различных областях: от создания иммерсивных игровых миров до разработки высоконагруженных веб-приложений и уникального UI/UX дизайна.
-
-Здесь вы найдете кейсы, демонстрирующие мой подход к решению задач, работу со стеком технологий и визуальную составляющую проектов.
-
-> ⚠️ **Примечание:** В целях сохранения интеллектуальной собственности и безопасности коммерческих продуктов, исходный код проектов не публикуется. Представлены только скриншоты, видео-демонстрации, архитектурные схемы и описание реализованных функций.
-
----
-
-## 🛠 Мой Стек Технологий
-
-| Направление | Технологии & Инструменты |
-| :--- | :--- |
-| **🎮 Game Dev** | `Unreal Engine 5` `Unity` `C++` `Blueprints` `C#` `MetaHuman` |
-| **🌐 Web Dev** | `PHP` `MySQL` `JavaScript` `HTML5` `CSS3` `Obfuscation` |
-| **⚛️ Web Apps** | `React` `Next.js` `NestJS` `Node.js` `TypeScript` `Tailwind` |
-| **📱 Mobile** | `React Native` `Flutter` (базово) |
-| **🎨 Design** | `Figma` `Adobe Photoshop` `Illustrator` `Prototyping` `UI/UX` |
+<h1 align="center">Freezy · Selected Work</h1>
+<p align="center">Full-stack development, games, and interface design</p>
+<p align="center">
+  <a href="#selected-projects">Projects</a> ·
+  <a href="#contact">Contact</a>
+</p>
 
 ---
 
-## 📂 Каталог Проектов
+## Selected projects
 
-### 🎮 Game Development (Unreal Engine 5 & Unity)
-Разработка игровой логики, создание окружения, работа с частицами и пост-обработкой.
+### Mica
+**Browser · Rust / Servo**
 
-| Проект | Движок | Роль | Описание |
-| :--- | :--- | :--- | :--- |
-| **[Forgetten]** | UE5 | LevelDesign, ArtDesign, Programmer, ProjectManager | *Сюжетный психологический хоррор. (В разработке...).* |
+A privacy-focused browser with a customizable interface and an independent rendering engine. The public repository is the place to follow development and share feedback.
 
-### ⚛️ Web Applications (React, Next.js, NestJS)
-Сложные клиент-серверные приложения, SPA, панели администратора и сервисы.
+[Explore Mica on GitHub →](https://github.com/FreezyIos/mica-browser)
 
-| Проект | Стек | Роль | Описание |
-| :--- | :--- | :--- | :--- |
-| **[DevHub]** | React + NestJS | Fullstack | *Каталог различных полезных инструментов для разработчиков. (Проект временно заброшен).* |
+### Freezy Force
+**Studio website · In development**
 
-### 🌐 Web Development (PHP, JS, CMS)
-Промо-сайты, лендинги, кастомные CMS и интеграции.
+The website for Freezy Force, with a home for the studio’s work and updates.
 
-| Проект | Стек | Роль | Описание |
-| :--- | :--- | :--- | :--- |
-| **[THE LAST WAVE](./the-last-wave)** | PHP, MySQL, JS | Fullstack | *Промо-сайт игры с собственной CMS, системой аналитики и сложными JS-анимациями.* |
+[Freezy Force website →](https://freezyforce.ru/)
 
-### 📱 Mobile Applications
-Кроссплатформенные приложения для iOS и Android.
+### The Last Wave
+**Game promo website · UI/UX and full-stack development**
 
-| Проект | Стек | Роль | Описание |
-| :--- | :--- | :--- | :--- |
-| **[Московское долголетие (фан)]** | React Native (Expo) | Mobile Dev | *Приложение с некоторым функционалом Московского долголетия с приятным дизайном и удобством для пожилых.* |
-| *[Добавить проект]* | ... | ... | ... |
+An interactive site for a psychological horror game, with a custom content management system and motion design inspired by the game. The case study shows the interface, mobile layout, and admin tools.
 
-### 🎨 Design & UI/UX (Figma, Photoshop)
-Концепты интерфейсов, редизайн, графический дизайн и прототипирование.
+<a href="./the-last-wave"><img src="./the-last-wave/images/hero-section.jpg" alt="The Last Wave promo website hero section" width="640"></a>
 
-| Проект | Инструменты | Тип | Описание |
-| :--- | :--- | :--- | :--- |
-| **[THE LAST WAVE]** | Figma | UI/UX | *Разработка макета для промо-сайта игры "The last wave"* |
+[View the case study →](./the-last-wave)
+
+### Yomi: The Boundary
+**Game · In development**
+
+A narrative psychological horror game. The source repository is private.
 
 ---
 
-## 📬 Контакты
-Я открыт для предложений по сотрудничеству в любых указанных направлениях.
+## Contact
 
-- **Telegram:** [@matvey_freezy](https://t.me/matvey_freezy)
-- **TG Channel:** [@freezy_dev](https://t.me/freezy_dev) 
-- **Email:** m.levochkin@freezyforce.ru
-
----
-© 2026 Freezy. Все права защищены.
+**Matvey (Freezy)** · [GitHub](https://github.com/FreezyIos) · [Telegram](https://t.me/matvey_freezy) · [Dev updates](https://t.me/freezy_dev) · [Email](mailto:m.levochkin@freezyforce.ru)
