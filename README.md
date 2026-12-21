@@ -1,46 +1,46 @@
-<h1 align="center">Freezy · Selected Work</h1>
-<p align="center">Full-stack development, games, and interface design</p>
+<h1 align="center">Matvey Levochkin · Selected Work</h1>
+<p align="center">Full-stack developer · Web platforms, developer tooling, and games</p>
 <p align="center">
-  <a href="#selected-projects">Projects</a> ·
+  <a href="#platform--developer-tools">Platform &amp; developer tools</a> ·
+  <a href="#websites">Websites</a> ·
+  <a href="#games">Games</a> ·
   <a href="#contact">Contact</a>
+</p>
+
+<p align="center">
+  <a href="./freezyportfolio-web"><img src="./freezyportfolio-web/screenshots/projects.png" alt="The Freezy Portfolio work catalogue" width="46%"></a>
+  <a href="./nemo-v2"><img src="./nemo-v2/images/mir-wreck.webp" alt="NEMO-01 exploring the wreck of Mir" width="46%"></a>
 </p>
 
 ---
 
-## Selected projects
+## Platform & developer tools
 
-### Mica
-**Browser · Rust / Servo**
+| Project | What to look at |
+| :--- | :--- |
+| **[IT.Team Mini Apps](./itteam-miniapps)** · TypeScript, Next.js, NestJS | Mini-app catalog, developer console, and moderation workflows inside IT.Team. |
+| **[IT.Team Mini Apps SDK](./itteam-miniapps-sdk)** · TypeScript, React, Vite | The client bridge, React bindings, and developer documentation for embedded apps. |
+| **[Mica](https://github.com/FreezyIos/mica-browser)** · Rust, Servo | An independent browser project with a customizable interface. |
 
-A privacy-focused browser with a customizable interface and an independent rendering engine. The public repository is the place to follow development and share feedback.
+## Websites
 
-[Explore Mica on GitHub →](https://github.com/FreezyIos/mica-browser)
+| Project | What to look at |
+| :--- | :--- |
+| **[GameCraft: Synapse](./gamecraft)** | Event platform for an IT.Moscow game-development marathon. |
+| **[Qqwein Portfolio](./qqwein-portfolio)** | Artist website with a hand-drawn visual identity and a browsable illustration gallery. |
+| **[Freezy Portfolio](./freezyportfolio-web)** | My personal portfolio website, with a multilingual interface and an editorial backend. |
+| **[Freezy Force](./freezy-force)** | Game studio website with localized project pages and a CMS for news and careers. |
+| **[The Last Wave](./the-last-wave)** | Horror game promo site with custom motion, responsive layouts, and admin tools. |
 
-### Freezy Force
-**Studio website · In development**
+## Games
 
-A multilingual website for an independent game studio, with a showcase for Yomi: The Boundary and a CMS for projects, news, and careers.
+| Project | What to look at |
+| :--- | :--- |
+| **[NEMO v2](./nemo-v2)** · Unreal Engine, C++ | An underwater exploration prototype built around a robot, a hydrophone, and a wreck in the South Pacific. |
+| **Yomi: The Boundary** · In development | A narrative psychological horror game from Freezy Force. [Project page](https://freezyforce.ru/projects/yomi-the-boundary). |
 
-<a href="./freezy-force"><img src="./freezy-force/images/studio-home.jpg" alt="Freezy Force studio website homepage" width="640"></a>
-
-[View the case study →](./freezy-force) · [Studio website](https://freezyforce.ru/)
-
-### The Last Wave
-**Game promo website · UI/UX and full-stack development**
-
-An interactive site for a psychological horror game, with a custom content management system and motion design inspired by the game. The case study shows the interface, mobile layout, and admin tools.
-
-<a href="./the-last-wave"><img src="./the-last-wave/images/hero-section.jpg" alt="The Last Wave promo website hero section" width="640"></a>
-
-[View the case study →](./the-last-wave)
-
-### Yomi: The Boundary
-**Game · In development**
-
-A narrative psychological horror game. The source repository is private.
-
----
+The case studies contain project descriptions and screenshots, not project source files.
 
 ## Contact
 
-**Matvey (Freezy)** · [GitHub](https://github.com/FreezyIos) · [Telegram](https://t.me/matvey_freezy) · [Dev updates](https://t.me/freezy_dev) · [Email](mailto:m.levochkin@freezyforce.ru)
+**Matvey (Freezy)** · [Website](https://freezy.freezyforce.ru/) · [GitHub](https://github.com/FreezyIos) · [Telegram](https://t.me/matvey_freezy) · [Dev updates](https://t.me/freezy_dev) · [Email](mailto:m.levochkin@freezyforce.ru)
